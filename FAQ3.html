@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>ハイライト切り替え</title>
+    <style>
+        .highlight {
+            background-color: yellow;
+            font-weight: bold;
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="toggleHighlight()">表示</button>
+
+    <div id="displayArea">
+        この部分のハイライトが切り替わります
+    </div>
+
+    <script>
+        function toggleHighlight() {
+            const displayArea = document.getElementById("displayArea");
+            displayArea.classList.toggle("highlight");
+        }
+    </script>
+</body>
+</html>

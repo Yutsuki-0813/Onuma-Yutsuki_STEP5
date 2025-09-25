@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>入力表示サンプル</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 5px 10px;
+        }
+        button {
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h2>テキスト入力</h2>
+    <input type="text" id="inputText" placeholder="ここに入力してください">
+    <button id="showButton" onclick="showText()">表示</button>
+
+    <p id="output"></p> <!-- 入力値を表示する場所 -->
+
+    <!-- テーブル -->
+    <table id="dataTable">
+        <thead>
+            <tr>
+                <th>入力データ</th>
+                <th>操作</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- 新しい行はここに追加 -->
+        </tbody>
+    </table>
+
+    <script src="FAQ4&5.js"></script>
+</body>
+</html>
